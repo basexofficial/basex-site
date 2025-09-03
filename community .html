@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Community • BASEX</title>
+  <meta name="description" content="BASEX — the base of connection in Mansfield, Texas." />
+  <meta property="og:title" content="Community • BASEX" />
+  <meta property="og:description" content="BASEX — the base of connection in Mansfield, Texas." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script defer src="/assets/script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/index.html" aria-label="BASEX home">
+    <img src="/assets/logo.svg" alt="" width="36" height="36" />
+    <span class="brand-text">BASEX</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/services.html">Services</a>
+    <a href="/book.html" class="cta">Request</a>
+    <a href="/community.html">Community</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/advertise.html">Promote Local</a>
+  </nav>
+</header>
+<main class="container">
+
+<h1>Community</h1>
+<p class="lead">News, events, and shout‑outs from around Mansfield, Texas — curated by the BASEX team.</p>
+
+<section>
+  <h2>Local Biz of the Week</h2>
+  <article class="card">
+    <h3><!-- Replace with business name -->Mansfield Favorite: Example Coffee</h3>
+    <p><!-- Replace with blurb -->A cozy spot near Historic Downtown — try the seasonal latte!</p>
+    <p class="small note">Want to be featured? <a href="/advertise.html">Promote your local business</a>.</p>
+  </article>
+</section>
+
+<section>
+  <h2>Events Coming Up</h2>
+  <ul class="list">
+    <li><strong>Back‑to‑School Drive</strong> — Sept 10 @ Community Center</li>
+    <li><strong>Friday Night Lights</strong> — Varsity game this Friday</li>
+    <li><strong>Farmers Market</strong> — Saturdays 9–1pm</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Polls & Anonymous Questions</h2>
+  <p>Vote on fun topics or drop a question anonymously. We’ll share results on this page.</p>
+  <form name="poll" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="form">
+    <input type="hidden" name="form-name" value="poll" />
+    <p class="hidden">
+      <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+    </p>
+    <fieldset>
+      <legend>Which new service should we add next?</legend>
+      <label><input type="radio" name="new_service" value="Car Wash Pop‑ups"> Car Wash Pop‑ups</label>
+      <label><input type="radio" name="new_service" value="Grocery Delivery"> Grocery Delivery</label>
+      <label><input type="radio" name="new_service" value="Study Group Nights"> Study Group Nights</label>
+    </fieldset>
+    <label>Anonymous question or shout‑out (optional)
+      <textarea name="anon_msg" rows="4" placeholder="Type here…"></textarea>
+    </label>
+    <button class="btn" type="submit">Submit</button>
+  </form>
+</section>
+
+</main>
+<footer class="site-footer">
+  <p><strong>BASEX</strong> — the base of connection • Mansfield, Texas</p>
+  <p>
+    Email: <a href="mailto:hello@basex-example.com">hello@basex-example.com</a> •
+    Instagram: <a href="#" aria-label="Instagram">@basexmansfield</a>
+  </p>
+  <p class="small">© <span id="year"></span> BASEX. Student‑run hub of services. Proudly built with GitHub + Netlify.</p>
+</footer>
+</body>
+</html>

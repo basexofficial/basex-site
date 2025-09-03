@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promote Local Business • BASEX</title>
+  <meta name="description" content="BASEX — the base of connection in Mansfield, Texas." />
+  <meta property="og:title" content="Promote Local Business • BASEX" />
+  <meta property="og:description" content="BASEX — the base of connection in Mansfield, Texas." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script defer src="/assets/script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/index.html" aria-label="BASEX home">
+    <img src="/assets/logo.svg" alt="" width="36" height="36" />
+    <span class="brand-text">BASEX</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/services.html">Services</a>
+    <a href="/book.html" class="cta">Request</a>
+    <a href="/community.html">Community</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/advertise.html">Promote Local</a>
+  </nav>
+</header>
+<main class="container">
+
+<h1>Promote Local Business</h1>
+<p class="lead">Reach Mansfield families and students on our Community page.</p>
+
+<div class="pricing">
+  <div class="price-card">
+    <h3>Basic Feature</h3>
+    <p class="price">$15 / month</p>
+    <ul>
+      <li>Mention in “Biz of the Week”</li>
+      <li>Short blurb + link</li>
+      <li>1x/month Instagram story</li>
+    </ul>
+  </div>
+  <div class="price-card highlight">
+    <h3>Featured Spotlight</h3>
+    <p class="price">$25 / month</p>
+    <ul>
+      <li>Top placement for a week</li>
+      <li>Longer blurb + photo</li>
+      <li>2x/month Instagram story</li>
+    </ul>
+  </div>
+</div>
+
+<p><strong>Ready to promote?</strong> Send your details and we’ll confirm availability.</p>
+
+<form name="advertise" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+  <input type="hidden" name="form-name" value="advertise">
+  <p class="hidden">
+    <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+  </p>
+  <label>Contact Name
+    <input type="text" name="name" required>
+  </label>
+  <label>Business Name
+    <input type="text" name="business" required>
+  </label>
+  <label>Website / Instagram
+    <input type="text" name="link" placeholder="https:// or @handle">
+  </label>
+  <label>Package
+    <select name="package" required>
+      <option value="">Select…</option>
+      <option>Basic Feature — $15/mo</option>
+      <option>Featured Spotlight — $25/mo</option>
+    </select>
+  </label>
+  <label>Blurb (optional)
+    <textarea name="blurb" rows="4" placeholder="Tell us about your business…"></textarea>
+  </label>
+  <button class="btn primary" type="submit">Request Spot</button>
+</form>
+
+</main>
+<footer class="site-footer">
+  <p><strong>BASEX</strong> — the base of connection • Mansfield, Texas</p>
+  <p>
+    Email: <a href="mailto:hello@basex-example.com">hello@basex-example.com</a> •
+    Instagram: <a href="#" aria-label="Instagram">@basexmansfield</a>
+  </p>
+  <p class="small">© <span id="year"></span> BASEX. Student‑run hub of services. Proudly built with GitHub + Netlify.</p>
+</footer>
+</body>
+</html>
